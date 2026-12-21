@@ -1,0 +1,12 @@
+#directory{scroll-margin-top:12px}
+#directory form{margin:26px 0 12px}
+#directory select{width:100%;min-width:0}
+#directory [role=status]{color:#475e55;font-size:15px}
+.entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:16px}
+.entries article{display:flex;align-items:start;flex-direction:column;gap:9px;border:1px solid #cad5c9;background:#f2f5ec;padding:23px;border-radius:16px}
+.entries h3,.entries p{margin:0}
+.entries article>small:first-child{color:#994024;text-transform:uppercase;letter-spacing:1.4px;font:600 13px monospace}
+.entries article>small:last-of-type{margin-top:auto;padding-top:9px}
+.entries nav{padding-top:10px;font-weight:600;font-size:16px}
+.entries a:hover{color:#984426}
+@media(max-width:620px){#directory form label{flex-basis:100%}}
