@@ -1,5 +1,13 @@
 const catalogue=[
  [
+  "BitSecure-Fraud-Detection",
+  "BitSecure",
+  "Machine Learning",
+  "Explore 432 fraud detection experiments and test a six-model scoring example on synthetic data.",
+  "Python · Anomaly detection · Ensemble learning",
+  ""
+ ],
+ [
   "EduLoan-AI",
   "EduLoan AI",
   "Finance",
